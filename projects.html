@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects - Malaika Nazir</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+  <nav class="nav">
+    <div class="brand">Malaika's Dashboard</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h1>Projects</h1>
+      <p>Use the filter to show projects by technology.</p>
+
+      <div class="filter-row">
+        <label>Filter:
+          <select id="tech-filter">
+            <option value="all">All</option>
+            <option value="web">Web</option>
+            <option value="mobile">Mobile</option>
+            <option value="ai">AI</option>
+            <option value="iot">IoT</option>
+          </select>
+        </label>
+        <button id="sort-btn" class="btn">Sort by Title</button>
+      </div>
+
+      <div id="projects-list" class="projects-grid">
+        <article class="project-card" data-tech="web">
+          <h2>Final Year Project: Event Decoration & Vendor Marketplace</h2>
+          <p class="desc"><strong>Short description:</strong> A platform that lets students, socialites, and university representatives create events, get AI-generated decoration themes and previews, and hire verified vendors for catering, photography, and decoration. It integrates budget tracking, in-app chat, and vendor management.</p>
+          <p><strong>Technologies used:</strong> HTML, CSS, JavaScript, Node.js, Firebase, AI services (for theme suggestions)</p>
+          <p><strong>Problem Statement:</strong> Event organizers lack an affordable, campus-friendly system to plan events, find trusted vendors, and preview decoration themes.</p>
+          <p><strong>Unique Proposition:</strong> AI Theme Recommender with AR previews and vendor matching based on budget & ratings.</p>
+          <p><strong>Competitor Info:</strong> Existing event systems are generic or expensive; this focuses on affordable, AI-driven decoration previews and vendor management.</p>
+          <p><strong>Link:</strong> <a href="#" target="_blank">Demo / Repo </a></p>
+        </article>
+
+        <article class="project-card" data-tech="iot">
+          <h2>Smart Classroom Energy Management System</h2>
+          <p class="desc"><strong>Short description:</strong> An IoT + AI solution that automatically controls classroom lights, fans, and ACs based on occupancy and schedule, reducing unnecessary power usage.</p>
+          <p><strong>Technologies used:</strong> Arduino, NodeMCU (ESP8266), PIR Sensors, Relay Module, Firebase, Python (AI model)</p>
+          <p><strong>Problem Statement:</strong> Classrooms waste electricity because fans and lights remain on even when empty or during off-hours.</p>
+          <p><strong>Unique Proposition:</strong> Smart automation with motion detection, real-time monitoring, and AI-based predictive scheduling for energy optimization.</p>
+          <p><strong>Competitor Info:</strong> Existing energy systems are costly and industrial; this focuses on low-cost, educational institution deployment.</p>
+          <p><strong>Link:</strong> <a href="#" target="_blank">Demo / Repo</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Malaika Nazir — projects </small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

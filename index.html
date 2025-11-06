@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Malaika Nazir - Personal Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand">Malaika's Dashboard</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="hero card">
+      <img src="assets/image.jpg" alt="Profile" class="profile">
+      <div>
+        <h1>Malaika Nazir</h1>
+        <p>Hello! I'm Malaika Nazir, a Computer Science student passionate about technology, creativity, and building meaningful digital experiences.</p>
+
+        <div class="controls">
+          <button id="theme-toggle" class="btn">Toggle Theme (Home only)</button>
+        </div>
+
+        <div id="mini-clock" class="mini-clock" title="Session timer and clock">
+          <div id="clock-time">--:--:--</div>
+          <div id="session-time">Viewed: 00:00:00</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-card card">
+      <h2>Contact Me</h2>
+      <form id="contact-form" novalidate>
+        <label>Name<span class="req">*</span><input type="text" id="name" required></label>
+        <label>Email<span class="req">*</span><input type="email" id="email" required></label>
+        <label>Message<span class="req">*</span><textarea id="message" rows="4" required></textarea></label>
+        <button class="btn" type="submit">Send Message</button>
+        <div id="form-msg" class="form-msg" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Malaika Nazir — Interactive Personal Dashboard</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
